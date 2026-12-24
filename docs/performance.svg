@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 208" role="img" aria-labelledby="title">
+  <title id="title">labram-tensorrt: separate experiment baselines, bars start at zero</title>
+  <rect width="1060" height="208" rx="18" fill="#f3f6fb"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#122b46">
+    <g transform="translate(30 0)">
+      <text y="37" font-size="15" font-weight="bold" letter-spacing="1.2" fill="#405776">CPU   /   8 CORES   ·   B1</text>
+      <text y="72" font-size="23" font-weight="bold">Mean of two P50s (ms)</text>
+      <text x="465" y="72" text-anchor="end" font-size="24" font-weight="bold" fill="#00735e">−45.50%</text>
+      <text y="117" font-size="18">FP32</text>
+      <rect x="92" y="100" width="285" height="20" rx="4" fill="#e0e7ef"/>
+      <rect x="92" y="100" width="253.92" height="20" rx="4" fill="#607d9f"/>
+      <text x="465" y="117" font-size="17" text-anchor="end" font-weight="bold">133.64</text>
+      <text y="162" font-size="18">INT8</text>
+      <rect x="92" y="145" width="285" height="20" rx="4" fill="#e0e7ef"/>
+      <rect x="92" y="145" width="138.38" height="20" rx="4" fill="#07876f"/>
+      <text x="465" y="162" font-size="17" text-anchor="end" font-weight="bold">72.83</text>
+    </g>
+    <g transform="translate(560 0)">
+      <text y="37" font-size="15" font-weight="bold" letter-spacing="1.2" fill="#405776">GPU   /   A100   ·   B1</text>
+      <text y="72" font-size="23" font-weight="bold">Pooled short P50 (ms)</text>
+      <text x="465" y="72" text-anchor="end" font-size="24" font-weight="bold" fill="#00735e">−9.07%</text>
+      <text y="117" font-size="18">Smooth</text>
+      <rect x="92" y="100" width="285" height="20" rx="4" fill="#e0e7ef"/>
+      <rect x="92" y="100" width="271.58" height="20" rx="4" fill="#607d9f"/>
+      <text x="465" y="117" font-size="17" text-anchor="end" font-weight="bold">2.859</text>
+      <text y="162" font-size="18">Fused</text>
+      <rect x="92" y="145" width="285" height="20" rx="4" fill="#e0e7ef"/>
+      <rect x="92" y="145" width="246.95" height="20" rx="4" fill="#07876f"/>
+      <text x="465" y="162" font-size="17" text-anchor="end" font-weight="bold">2.600</text>
+    </g>
+    <path d="M530 24 V184" stroke="#c4d1df"/>
+  </g>
+</svg>

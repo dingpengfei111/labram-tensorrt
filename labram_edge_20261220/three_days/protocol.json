@@ -1,0 +1,11 @@
+{
+  "start": "2026-12-20", "finish_by": "2026-12-22", "seed": 20261220,
+  "backbone": "Atom-H D32 rank16", "teacher": "FP32 D32 before quantization",
+  "fit_dates": ["fit01", "fit02", "fit03", "fit04", "fit05", "fit06", "fit07", "fit08"],
+  "rank_dates": ["rank01", "rank02"], "development": "dev01", "use_test": false,
+  "fit_per_class_date": 64, "rank_per_class_date": 32,
+  "max_mib": 300, "budget_ms": 100, "max_ba_drop_pp": 0.1,
+  "target_disagreement_ratio_to_pc": 0.5, "legacy_disagreement_limit": 0.001,
+  "selection": "Select mixed precision on train dates only; validate the frozen graph against same-shape ORT FP32 at full coverage. All other variants use common 896-window development screen. No claim of independent testing.",
+  "alternatives": ["weight-and-activation QAT with STE", "QAT with logit distillation", "physical FFN channel pruning with and without recovery"]
+}

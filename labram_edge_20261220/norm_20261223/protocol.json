@@ -1,0 +1,11 @@
+{
+  "arms": ["smooth", "plugin", "norm", "corrected"],
+  "fit": "80 frozen calibration windows, first of each group of ten for kernel timing",
+  "rank": "240 training-side windows, subsample stride 24 for code validation",
+  "norm_gate": "max absolute code difference <= 1, mismatch <= 1e-4 vs CPU ORT and FP64, no nonfinite inputs",
+  "correction": "sequential block residual matching, FC2 bias shift = mean(teacher - student) * gamma2 / (gamma2^2 + 1e-4), calibration only",
+  "selection": "eligible new engines: four-round median <= prior plugin, rank centered MSE <= 1.05 x prior plugin; choose minimum rank centered MSE, tie-break by changes. At most one frozen engine gets one development inference.",
+  "accept": "vs prior plugin: P50 lower and centered MSE increase <=5%; or MSE lower by >=10% with P50 no worse. Strict: plan <=300 MiB, P50 <=3ms, worst P99 <=4ms, BA loss <=0.1pp and <=11 disagreements vs FP32.",
+  "development": "dev01",
+  "use_test": false
+}

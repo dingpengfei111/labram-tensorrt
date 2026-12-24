@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-23",
+  "purpose": "Exploratory projection operand rounding, not low-bit runtime or evaluation on a new split",
+  "batch": 16,
+  "calibration": "80 historical fit windows from eight dates",
+  "ranking": "240 historical training windows from two other dates, ORT FP32 B1 reference",
+  "development": "audit existing predictions only, no new inference",
+  "use_test": false,
+  "alpha": [0.0, 0.25, 0.5, 0.75, 1.0],
+  "roles": ["QKV", "out", "FC1", "FC2"]
+}

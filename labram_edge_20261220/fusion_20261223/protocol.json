@@ -1,0 +1,11 @@
+{
+  "shape": [129, 800, 3200],
+  "fit": [0, 10, 20, 30, 40, 50, 60, 70],
+  "rank": [0, 24, 48, 72, 96, 120, 144, 168, 192, 216],
+  "layers": 32,
+  "rounds": 6,
+  "samples": 40,
+  "warmup": 12,
+  "gate": "max absolute code error <= 1 and mismatch rate <= 0.0001 vs INT32 reference and ORT, split and fused identical. Require lower median than smooth TRT in every round before considering plugin integration. No dev or test access.",
+  "scope": "Independent real FC1 INT8 inputs, one per layer, not a connected encoder. Tune on fit only. Interleave graph replays on the original exclusive GPU."
+}

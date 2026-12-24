@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-23",
+  "model": "Atom-H D32 rank16 epoch 8",
+  "sources": ["round2/input80.onnx", "feasibility_20261223/smooth.onnx"],
+  "arms": ["input80", "onlyfc2", "nofc2", "smooth"],
+  "alpha": 0.75,
+  "screen": "240 historical rank windows from training dates; ORT CPU FP32 B1 reference",
+  "diagnostic": "80 calibration windows only for sensitivity, no fitting weights or use of test days",
+  "profile": "nsys CUDA graph node trace, isolated from timing",
+  "timing": "A100 PCIe 40 GB B1 same decoder, 20 warmups per mode; graph 2 x 240 pooled P50 and worst round P99",
+  "followup": "Choose at most one new candidate before dev. Rank by centered MSE, then changes among variants with at most 16 smoothed FC2s and other roles smoothed. Report both performance and quality even if unsuccessful.",
+  "target": "Recover >=50% of smooth minus input80 median latency at <=5% higher centered MSE vs smooth, or >=15% lower MSE with no more changes. Strict substitution gates unchanged.",
+  "development": "dev01 only for frozen candidate and verified existing baselines",
+  "use_test": false
+}

@@ -1,0 +1,10 @@
+{
+  "date":"2026-12-21", "checkpoint":"Atom-H D32 rank16 epoch 8", "development":"dev01", "test":false,
+  "input":[128,200], "batches":[1,2,4,8,16,32], "profile":[1,8,32],
+  "reference":"three_days/fp_day.npz (ORT CPU FP32 B1), also compare to PyTorch GPU B1 FP32 with TF32 disabled",
+  "quality":"B1 on all 11641 dev windows, no model selection on dev; all fine-tuned weights and PTQ thresholds frozen",
+  "trt":["fp32","fp16","input80","min80","pct80","entropy80","dynamic"],
+  "benchmark":"warm 20, repeat 240 fixed training windows in forward and reverse configuration order; measure wall clock with host input and output; report graph capture separately",
+  "primary":"FP16 static B1; evaluate CUDA graph, double buffering and 10 Hz raw replay on this prespecified engine when available",
+  "deadline_ms":100,"max_action_drop_pp":0.1,"legacy_change_rate":0.001,"seed":20261221
+}

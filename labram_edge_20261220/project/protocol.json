@@ -1,0 +1,7 @@
+{
+  "candidate": "norm",
+  "arms": ["input80", "smooth", "plugin", "norm"],
+  "timing": "Use the existing C++ repeat binary on the original exclusive GPU. Each arm: 4 rotated runs x 240, then 2400 continuous. Pool short P50, take worst short P99; report continuous separately. No tuning or reselection.",
+  "quality": "Only recheck existing development logits against ORT B1. Do not rerun or tune on development data.",
+  "use_test": false
+}
